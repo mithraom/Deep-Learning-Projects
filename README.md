@@ -1,4 +1,4 @@
-# Deep Learning Laboratory (21MDC66)
+# Deep Learning Projects
 
 Practical implementations for the 21MDC66 Deep Learning Laboratory course. Each application is in its own folder.
 
