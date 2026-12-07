@@ -1,70 +1,28 @@
-# 🧠 Deep Learning Laboratory (21MDC66)
+# Deep Learning Laboratory (21MDC66)
 
-Practical implementations for the **21MDC66: Deep Learning Laboratory** course. Each application lives in its own folder with its own `requirements.txt` and can be run independently.
+Practical implementations for the 21MDC66 Deep Learning Laboratory course. Each application is in its own folder.
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-Image%20Processing-5C3EE8?logo=opencv&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
-![Progress](https://img.shields.io/badge/Progress-1%20of%208-orange)
+## Applications
 
-## 🎯 Course Outcomes
+| # | Application | Topic | Status |
+|---|-------------|-------|--------|
+| 1 | [Image Analyzer](Application_1_Image_Analyzer) | Viewing digital images, bits and bytes, sampling and quantization | Done |
+| 2 | Geometric Transformations | Scaling, translation, rotation, sums and differences | Planned |
+| 3 | Histograms and Filters | Histograms, linear and non-linear filters | Planned |
+| 4 | Edge Detection | Edge detection using operators | Planned |
+| 5 | Multi-Layer Neural Network | Build a multi-layer network and analyze real data | Planned |
+| 6 | Object Detection | Object detection using a CNN | Planned |
+| 7 | Sentiment Analysis | Sentiment analysis in a network graph using an RNN | Planned |
+| 8 | LSTM Network | Long Short-Term Memory network | Planned |
 
-| CO | Outcome |
-|----|---------|
-| CO1 | Apply and implement deep feed-forward networks, CNN and RNN models for analyzing complex real-world systems |
-| CO2 | Apply and implement regularization and optimization techniques to improve deep feed-forward models |
-| CO3 | Execute image representation, enhancement and segmentation techniques for analysis applications |
-
-## 📂 Applications
-
-| # | Application | Topic | CO | Status |
-|---|-------------|-------|----|--------|
-| 1 | [Digital Image Processing Simulator](Application_1_Image_Analyzer) | Viewing digital images, bits and bytes, sampling and quantization | CO3 | ✅ Done |
-| 2 | Geometric Transformations | Scaling, translation, rotation; sums and differences on grayscale and color images | CO3 | ⏳ Planned |
-| 3 | Histograms and Filters | Histograms, linear and non-linear filters | CO3 | ⏳ Planned |
-| 4 | Edge Detection | Edge detection algorithms using operators | CO3 | ⏳ Planned |
-| 5 | Multi-Layer Neural Network | Build an MLP and analyze real data | CO1, CO2 | ⏳ Planned |
-| 6 | Object Detection | Object detection using a Convolutional Neural Network | CO1 | ⏳ Planned |
-| 7 | Sentiment Analysis | Sentiment analysis in a network graph using an RNN | CO1 | ⏳ Planned |
-| 8 | LSTM Network | Long Short-Term Memory network implementation | CO1 | ⏳ Planned |
-
-## 🖼️ Application 1: Digital Image Processing Simulator
-
-An interactive Streamlit app that shows how a digital image is stored and how its quality changes when resolution or intensity levels are reduced.
-
-| Module | What it does |
-|--------|--------------|
-| **Image Viewer** | Displays the original RGB image and its grayscale version, with dimensions and pixel values |
-| **Bits & Bytes Analyzer** | Calculates total pixels, bits per pixel, and memory in bytes and KB; inspects any individual pixel |
-| **Image Sampling** | Reduces resolution by a factor of 2, 4 or 8 and compares dimensions and pixel counts |
-| **Image Quantization** | Reduces grayscale intensity to 2, 4, 8 or 16 levels and compares visual quality, error and histograms |
-
-### Screenshots
-
-| Image Viewer | Bits & Bytes |
-|---|---|
-| ![Viewer](Application_1_Image_Analyzer/screenshots/viewer.png) | ![Bits](Application_1_Image_Analyzer/screenshots/bits.png) |
-
-| Sampling | Quantization |
-|---|---|
-| ![Sampling](Application_1_Image_Analyzer/screenshots/sampling.png) | ![Quantization](Application_1_Image_Analyzer/screenshots/quantization.png) |
-
-## 🚀 Quick Start
+## Run Application 1
 
 ```bash
-git clone https://github.com/mithraom/deep-learning-lab.git
-cd deep-learning-lab/Application_1_Image_Analyzer
+cd Application_1_Image_Analyzer
 pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-The app opens at `http://localhost:8501`.
+## Tech Stack
 
-## 🛠️ Tech Stack
-
-Python · Streamlit · OpenCV · NumPy · Matplotlib · Pillow
-(TensorFlow / PyTorch will be added for the neural network applications.)
-
-## 👤 Author
-
-**Mithra** · [GitHub](https://github.com/mithraom)
+Python, Streamlit, OpenCV, NumPy, Matplotlib, Pillow
